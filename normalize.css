@@ -8,6 +8,12 @@
  * Corrects `block` display not defined in IE 8/9.
  */
 
+img.emoji {  
+// Override any img styles to ensure Emojis are displayed inline
+margin: 0px !important;
+display: inline !important;
+vertical-align: middle; }
+
 article,
 aside,
 details,
